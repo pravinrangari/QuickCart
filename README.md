@@ -24,7 +24,7 @@ A modern and responsive Shopping Quick Cart application built using **React.js**
 * VS Code
 * Git & GitHub
 * Vercel (Deployment)
-* 
+  
 ## 🎯 Future Improvements
 
 *  Wishlist feature
